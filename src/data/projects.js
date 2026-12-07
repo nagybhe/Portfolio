@@ -289,5 +289,26 @@ export const projects = [
         startDate: '2026',
         endDate: '2026',
         status: 'Completo'
+    },
+    {
+        id: 18,
+        title: 'Desafio Técnico - QA Automation - Maxxidata',
+        category: 'challenges',
+        description:
+            'Desafio técnico de QA Automation para a Maxxidata, focado na construção e validação de uma API de planejamento financeiro de viagem. Inclui revisão de documentação com apontamento de ambiguidades, criação de casos de teste baseados no modelo formal ISTQB, e implementação da API completa em Node.js/Express com persistência em memória. O projeto conta com automação de testes de API utilizando Jest e Supertest, cobrindo cenários positivos, negativos e de borda (validação de CPF, datas, paginação e regras de negócio), além de documentação completa (README) para execução local do projeto e dos testes.',
+        technologies: [
+            'Node.js',
+            'Express',
+            'Jest',
+            'Supertest',
+            'JavaScript',
+            'ISTQB',
+            'REST API'
+        ],
+        images: [`${THUMB}/MAXXIDATA.webp`],
+        githubUrl: 'https://github.com/nagybhe/Desafio-QA-Automation-MAXXIDATA',
+        startDate: '2026',
+        endDate: '2026',
+        status: 'Completo'
     }
 ];

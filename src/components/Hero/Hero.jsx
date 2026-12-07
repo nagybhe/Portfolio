@@ -37,7 +37,7 @@ const Hero = () => {
                             className="hero-img"
                             width="220"
                             height="220"
-                            fetchPriority="high"
+                            fetchpriority="high"
                             decoding="async"
                         />
                         <div className="profile-glow"></div>

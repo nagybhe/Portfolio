@@ -128,7 +128,7 @@ const Header = ({ onContactClick }) => {
                             className="img-fluid rounded-circle profile-img"
                             width="120"
                             height="120"
-                            fetchPriority="high"
+                            fetchpriority="high"
                             decoding="async"
                         />
                         {/* Marca da sidebar: o <h1> da página é o do Hero. */}
