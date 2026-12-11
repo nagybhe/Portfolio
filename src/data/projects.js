@@ -310,5 +310,28 @@ export const projects = [
         startDate: '2026',
         endDate: '2026',
         status: 'Completo'
+    },
+    {
+        id: 20,
+        title: 'Desafio Técnico - Quality Assurance Wolf',
+        category: 'challenges',
+        description:
+            'Desafio técnico de QA Automation para a QA Wolf, focado no desenvolvimento de um script de automação com Playwright. A aplicação acessa a página "Newest" do Hacker News, navega e pagina por múltiplas telas para coletar exatamente 100 artigos únicos, validando de forma automatizada se todos estão devidamente ordenados do mais novo para o mais antigo. Durante a execução, o script exibe o progresso da coleta em tempo real e destaca os detalhes do artigo mais recente e do centésimo.',
+        technologies: [
+            'JavaScript',
+            'Node.js',
+            'Playwright',
+            'Chromium',
+            'Cucumber',
+            'Gherkin',
+            'Express',
+            'Hono',
+            'Zod'
+        ],
+        images: [`${THUMB}/QAWOLF.webp`],
+        githubUrl: 'https://github.com/nagybhe/Desafio-QA-Wolf',
+        startDate: '2026',
+        endDate: '2026',
+        status: 'Completo'
     }
 ];
